@@ -1,0 +1,636 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  
+  
+}
+
+
+/* header design */
+/* header{
+    height: 200px;
+    width: 100%;
+     opacity: 0.8; 
+    background-color:#faf8f8df;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-bottom: 2px solid grey;
+    margin-bottom: 10px;
+    position: fixed;
+    z-index: 1000;
+} */
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    border-bottom: 2px solid grey;
+    background: #fff;   /* IMPORTANT: solid background */
+    z-index: 1000;
+}
+
+.first{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.first img{
+    width: 200px;
+    height: 100px;
+    padding: 0px;
+    margin: 0px 70px;
+    background: transparent;
+}
+
+.first nav a{
+      text-decoration: none;
+      margin-left: 35px;
+      color: grey;
+      font-size: 17px;    
+}
+.first nav a:hover{
+    color: black;
+}
+.last button{
+    padding: 15px;
+    border-radius: 40px;
+    outline: none;
+    border: none;
+    background-color: rgb(195, 192, 192);
+    background: transparent;
+    
+
+}
+.last button a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    color:grey;
+}
+.last button:hover{
+    color: black;
+   background-color: rgb(195, 192, 192);
+}
+.last button a:hover{
+    color: black;
+}
+
+
+
+/*  */
+.second {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  padding: 8px 8px 8px 24px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  width: 60%;
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+
+.items {
+  flex: 1;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.items:hover {
+  background-color: #f7f7f7;
+  border-radius: 32px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #000;
+}
+
+.items input, .placeholder {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: #717171;
+  outline: none;
+  width: 100%;
+}
+
+.divider {
+  width: 1px;
+  height: 32px;
+  background-color: #ddd;
+}
+
+.search-button {
+  background-color: #ff385c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.search-button:hover {
+  background-color: #e31c5f;
+}
+
+/* section design */
+section{
+    margin-top: 200px;  /* header ke equal */
+    position: relative;
+    z-index: 1;
+}
+
+
+
+
+/* card design */
+#roots{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 0px;
+
+}
+.card{
+    width: 200px;
+    height: 200px;
+    border-radius: 16px;
+    margin: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s;
+    box-shadow: 0 0 2px black;
+    cursor: pointer;
+}
+.card:hover{
+     transform: translateY(-10px);
+    /* box-shadow: 0 0 20px red; */
+}
+
+.card img{
+    width: 100%;
+    height: 70%;
+    border-radius:16px 16px 0px 0px;
+    margin-bottom:10px;
+}
+.card_content{
+    width: 100%;
+    height: 30%;
+    border-radius: 0px 0px 16px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.card_content_child1{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;   
+}
+.card_content_child1 span{
+    margin-left: 5px;
+}
+.h4{
+    margin-left: 5px;
+}
+
+.card_content_child2{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+.card_content_child2 span{
+    margin-left:5px ;
+}
+
+
+
+/* design footer */
+footer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: #faf8f8df ;
+}
+.footer_heading{
+    padding: 20px;
+    margin-left: 30px;
+}
+
+.footer_header{
+       margin-top: 20px;
+       margin-left: 40px;
+       width: 100%;
+       height: auto;
+       background-color: #faf8f8df ;
+}
+.footer_header a{
+    text-decoration: none;
+    margin-left: 30px;
+    color: grey;
+}
+.footer_header a:hover{
+    color: black;
+}
+
+.footer_last{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    background: #faf8f8df;
+    width: 100%;
+    height: 100px;
+    margin-left: 40px;
+}
+
+/* popular section */
+
+
+.Popular {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  background: #faf8f8df;
+  gap: 15px; 
+  padding: 20px;
+  margin-bottom: 50px;
+}
+#popular{
+    display: grid;
+}
+
+/* art & culture */
+.art {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    background-color: #faf8f8df;
+    gap: 15px;
+    margin-bottom:50px;
+    padding: 20px;
+}
+#ArtCulture {
+   display: none;
+}
+
+/*Beach design  */
+.Beach{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    background-color: #faf8f8df;
+    gap: 15px;
+    margin-bottom:50px;
+    padding: 20px;
+}
+ #Beach{
+    display: none;
+} 
+/* mountains design */
+.Mountains {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  background: #faf8f8df;
+  gap: 15px; 
+  padding: 20px;
+  margin-bottom: 50px;
+}
+
+#Mountains{
+    display: none;
+} 
+
+/* outdoors design */
+.Outdoors {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    background-color: #faf8f8df;
+    gap: 15px;
+    margin-bottom:50px;
+    padding: 20px;
+}
+ #Outdoors{
+    display: none;
+} 
+
+/*things to do design  */
+.Thingstodo{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    background-color: #faf8f8df;
+    gap: 15px;
+    margin-bottom:50px;
+    padding: 20px;
+}
+ #Thingstodo{
+    display: none;
+} 
+
+/* in sabhi ka chikld */
+.item {
+  background: #faf8f8df;
+  padding: 10px;
+  border-radius: 8px;
+  list-style: none;
+}
+
+.item li {
+  font-weight: 600;
+  list-style: none;
+  margin-left: 30px;
+}
+
+.item span {
+  font-size: 14px;
+  color: #777;
+  margin-left: 30px;
+}
+.link{
+    display: grid;
+    grid-template-columns:repeat(3, 4fr);
+    background: #faf8f8df;
+    gap: 30px; 
+    padding: 20px;
+    margin-bottom: 50px;
+}
+
+.bold{
+    font-size: 15px;
+    font-weight: bold;
+}
+/* left ke liye */
+.left{
+    margin-left: 30px;
+}
+.left p{
+    margin: 10px;
+}
+.left p a{
+    text-decoration: none;
+    color: rgb(31, 26, 26);
+}
+.left p a:hover{
+    text-decoration: underline;
+}
+
+/* center ke liye */
+.center{
+    margin-left: 30px;
+}
+.center p{
+    margin: 10px;
+}
+.center p a{
+    text-decoration: none;
+    color: rgb(31, 26, 26);
+}
+.center p a:hover{
+    text-decoration: underline;
+}
+
+
+/* right ke liye */
+.right{
+    margin-left: 30px;
+}
+.right p{
+    margin: 10px;
+}
+.right p a{
+    text-decoration: none;
+    color: rgb(31, 26, 26);
+}
+.right p a:hover{
+    text-decoration: underline;
+}
+
+/* open page design */
+.hide{
+    display: none;
+}
+.container{
+    position: fixed;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  
+}
+#cross{
+    display: flex;
+    justify-content: right;
+    align-items:first baseline;
+}
+.hidden{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    height: 80vh;
+    border-radius: 20px;
+    box-shadow: 0px 5px 16px rgba(0, 0, 0, 0.5);
+}
+.child2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+   
+} 
+.schild{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+} 
+.schild img{
+    width:100px;
+    height: 100px;
+    
+}  
+#child1{
+    width: 100%;
+    height: 25%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+#child h2{
+    text-align: center;
+}
+#left{
+    
+}
+#child3{
+    width: auto;
+    height: 25%; 
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 20px;  
+}
+#child3 button{
+    height: 50px;
+    width: 70px;
+    color: white;
+    padding:10px 20px;
+    margin-right: 20px;
+    line-height: 1.2;
+    background-color: #000;
+    border-radius: 16px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    margin: 0px;
+    border: none;
+}
+
+/* filters design */
+#filterPopup{
+    position: fixed;
+    top: 22%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+.filterOption{
+    margin: 10px 0px;
+}
+
+.buttons{
+    background-color: #4caf50;
+    border: none;
+    padding: 0px 16px;
+    margin: 10px;
+    cursor: pointer;
+}
+.buttons:hover{
+    background-color: #ddd;
+}
+.hiddenpopup{
+    display: none;
+}
+
+/* responsive design */
+
+@media (max-width: 600px) {
+
+  /* HEADER FIX */
+  
+  .first {
+    width: 100%;
+    flex-direction: column;
+    /* align-items: center; */
+  }
+
+  .second {
+    width: 100%;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 15px;
+  }
+
+  /* NAV center */
+  .first nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .last {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  /* SEARCH ITEMS */
+  .items {
+    width: 100%;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .search-button {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  /* CARDS = 2 per row */
+  #roots {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 45%;   /* 👈 2 cards ek line me */
+    margin: 8px;
+  }
+
+  /* FOOTER TOP TO BOTTOM */
+  .Popular,
+  .art,
+  .Beach,
+  .Mountains,
+  .Outdoors,
+  .Thingstodo {
+    grid-template-columns: 1fr;   /* 👈 ek ke niche ek */
+  }
+
+  .link {
+    grid-template-columns: 1fr;   /* 👈 vertical */
+  }
+
+  .footer_last {
+    margin-left: 0;
+    text-align: center;
+    padding: 10px;
+  }
+}
+

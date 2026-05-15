@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="airbnbs.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+         <!-- header  -->
+         <header>
+            <div class="first">
+               <img src="./aimg/airedit.png" alt="">
+                <nav>
+                   <a href="#Home">Homes</a>
+                   <a href="#Experiences">Experiences</a>
+                   <a href="#Services">Services</a>
+                </nav>
+                <div class="last">
+                    <button id="become"><a href="#Becomeahost">Becom a host</a></button>
+
+                    <button id="filters"><a href="#filterPopup">Filter</a></button>
+                  
+                    <button id="menu" class="menu"><i class="fa-sharp fa-solid fa-bars"></i></button>
+                </div>
+            </div>
+            
+  <div class="second">
+  <div class="items">
+    <div class="label">Where</div>
+    <input type="text" placeholder="Search destinations">
+  </div>
+  
+  <div class="divider"></div>
+  
+  <div class="items">
+    <div class="label">When</div>
+    <div class="placeholder">Add dates</div>
+  </div>
+  
+  <div class="divider"></div>
+  
+  <div class="items">
+    <div class="label">Who</div>
+    <div class="placeholder">Add guests</div>
+  </div>
+  
+  <button class="search-button">
+    <svg viewBox="0 0 32 32" style="display:block;fill:none;height:16px;width:16px;stroke:currentColor;stroke-width:4;overflow:visible"><path fill="none" d="M13 24a11 11 0 1 0 0-22 11 11 0 0 0 0 22zm8-3 9 9"></path></svg>
+  </button>
+</div>
+
+         </header>
+
+         <section>
+
+         <div id="roots"></div>
+
+         <!-- footer create -->
+          <footer>
+            <div class="footer_heading"><h3>Inspiration for future getaways</h3></div>
+            <hr>
+            <div class="footer_header" id="footer">
+                <a href="#Popular">Popular</a>
+                <a href="#ArtCulture">Art & Culture</a>
+                <a href="#Beach">Beach</a>
+                <a href="#Mountains">Mountains</a>
+                <a href="#Outdoors">Outdoors</a>
+                <a href="#Thingstodo">Things to do</a>    
+            </div>
+            <div>
+             <!-- popular section -->
+           <div class="Popular" id="popular">
+              <div class="item">
+                <li>Cleveland </li>
+                <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+                <li>Dublin </li>
+                <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+               <li>Gulf Shores</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>North Myrtle Beach</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Portland</li>
+                <span> Cottage rentals</span>
+              </div>
+              <div class="item">
+                <li>Nice</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+               <li>Santo Domingo</li>
+               <span>Flat rentals</span>
+              </div>
+              <div class="item">
+               <li>St. Petersburg</li>
+               <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+               <li>Clearwater</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Outer Banks</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Osaka</li>
+               <span>Villa rentals</span>
+              </div>
+              <div class="item">
+               <li>Sarasota</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Branson</li>
+               <span>Cabin rentals</span>
+              </div>
+              <div class="item">
+               <li>Athens</li>
+               <span>Villa rentals</span>
+              </div>
+              <div class="item">
+               <li>Kauai</li>
+               <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+               <li>Port Aransas</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Pocono Mountains</li>
+               <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+               <li>Show more</li>
+              </div>    
+            </div>
+            
+            <!-- art & culture design -->
+             <div class="art" id="ArtCulture">
+              <div class="item">
+                <li>Sugarbush Resort</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Lucas Oil Stadium</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>North Cascades National Park</li>
+                <span>Cabin rentals</span>
+              </div>
+              <div class="item">
+                <li>Amalfi Coast</li>
+                <span>Villa rentals</span>
+              </div>
+              <div class="item">
+                <li>Northstar California Resort</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Namba Sta.</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Coronado Islands</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>National Harbor</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Cerritos Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Haeundae Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Cuyahoga Valley National Park</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Times Square</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Flathead Lake</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Paris</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Lake Tahoe</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Lake Como</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Assateague Island</li>
+                <span>Cottage rentals</span>
+              </div>
+              <div class="item">
+                <li>Show more</li>
+              </div>
+             </div>
+
+             <!--Beach desigh  -->
+             <div class="Beach" id="Beach">
+              <div class="item">
+                <li>Galveston Beach</li>
+                <span>Beachfront rentals</span>
+              </div>
+              <div class="item">
+                <li>Hanalei Bay</li>
+                <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+                <li>Flamenco Beach</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Bavaro Beach</li>
+                <span>Villa rentals</span>
+              </div>
+              <div class="item">
+                <li>Carmel Beach</li>
+                <span>Pet-friendly rentals</span>
+              </div>
+              <div class="item">
+                <li>Bean Point Beach</li>
+                <span>Pet-friendly rentals</span>
+              </div>
+              <div class="item">
+                <li>Whitecap Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Pirates Beach</li>
+                <span>Beachfront rentals</span>
+              </div>
+              <div class="item">
+                <li>Negril Seven Mile Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Jamaica Beach</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Patong Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Anna Maria</li>
+                <span>Cottage rentals</span>
+              </div>
+              <div class="item">
+                <li>San Miguel de Cozumel</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Seven Seas Beach</li>
+                <span>Pet-friendly rentals</span>
+              </div>
+              <div class="item">
+                <li>Turtle Beach</li>
+                <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+                <li>Misquamicut State Beach</li>
+                <span>Beachfront rentals</span>
+              </div>
+              <div class="item">
+                <li>Coligny Beach Park</li>
+                <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+                <li>Show more</li>
+              </div>
+             </div>
+
+             <!-- mountains  section -->
+           <div id="Mountains" class="Mountains">
+              <div class="item">
+                <li>Cleveland </li>
+                <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+                <li>Dublin </li>
+                <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+               <li>Gulf Shores</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>North Myrtle Beach</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Portland</li>
+                <span> Cottage rentals</span>
+              </div>
+              <div class="item">
+                <li>Nice</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+               <li>Santo Domingo</li>
+               <span>Flat rentals</span>
+              </div>
+              <div class="item">
+               <li>St. Petersburg</li>
+               <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+               <li>Clearwater</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Outer Banks</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Osaka</li>
+               <span>Villa rentals</span>
+              </div>
+              <div class="item">
+               <li>Sarasota</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Branson</li>
+               <span>Cabin rentals</span>
+              </div>
+              <div class="item">
+               <li>Athens</li>
+               <span>Villa rentals</span>
+              </div>
+              <div class="item">
+               <li>Kauai</li>
+               <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+               <li>Port Aransas</li>
+               <span>House rentals</span>
+              </div>
+              <div class="item">
+               <li>Pocono Mountains</li>
+               <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+               <li>Show more</li>
+              </div>    
+            </div>
+            
+            <!-- outdoors design -->
+             <div class="Outdoors" id="Outdoors">
+              <div class="item">
+                <li>Sugarbush Resort</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Lucas Oil Stadium</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>North Cascades National Park</li>
+                <span>Cabin rentals</span>
+              </div>
+              <div class="item">
+                <li>Amalfi Coast</li>
+                <span>Villa rentals</span>
+              </div>
+              <div class="item">
+                <li>Northstar California Resort</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Namba Sta.</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Coronado Islands</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>National Harbor</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Cerritos Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Haeundae Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Cuyahoga Valley National Park</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Times Square</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Flathead Lake</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Paris</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Lake Tahoe</li>
+                <span>House rentals</span>
+              </div>
+              <div class="item">
+                <li>Lake Como</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Assateague Island</li>
+                <span>Cottage rentals</span>
+              </div>
+              <div class="item">
+                <li>Show more</li>
+              </div>
+             </div>
+
+             <!--things to do desigh  -->
+             <div class="Thingstodo" id="Thingstodo">
+              <div class="item">
+                <li>Galveston Beach</li>
+                <span>Beachfront rentals</span>
+              </div>
+              <div class="item">
+                <li>Hanalei Bay</li>
+                <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+                <li>Flamenco Beach</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Bavaro Beach</li>
+                <span>Villa rentals</span>
+              </div>
+              <div class="item">
+                <li>Carmel Beach</li>
+                <span>Pet-friendly rentals</span>
+              </div>
+              <div class="item">
+                <li>Bean Point Beach</li>
+                <span>Pet-friendly rentals</span>
+              </div>
+              <div class="item">
+                <li>Whitecap Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Pirates Beach</li>
+                <span>Beachfront rentals</span>
+              </div>
+              <div class="item">
+                <li>Negril Seven Mile Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Jamaica Beach</li>
+                <span>Holiday rentals</span>
+              </div>
+              <div class="item">
+                <li>Patong Beach</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Anna Maria</li>
+                <span>Cottage rentals</span>
+              </div>
+              <div class="item">
+                <li>San Miguel de Cozumel</li>
+                <span>Flat rentals</span>
+              </div>
+              <div class="item">
+                <li>Seven Seas Beach</li>
+                <span>Pet-friendly rentals</span>
+              </div>
+              <div class="item">
+                <li>Turtle Beach</li>
+                <span>Monthly Rentals</span>
+              </div>
+              <div class="item">
+                <li>Misquamicut State Beach</li>
+                <span>Beachfront rentals</span>
+              </div>
+              <div class="item">
+                <li>Coligny Beach Park</li>
+                <span>Apartment rentals</span>
+              </div>
+              <div class="item">
+                <li>Show more</li>
+              </div>
+             </div>
+
+
+            </div>
+
+            <!-- create footer link  -->
+             <div class="link">
+              <div class="left">
+                <p class="bold">Support</p>
+                <p><a href="#Help Centre">Help Centre</a></p>
+                <p><a href="#Get help with a safety issue">Get help with a safety issue</a></p>
+                <p><a href="#AirCover">AirCover</a></p>
+                <p><a href="#Anti-discrimination">Anti-discrimination</a></p>
+                <p><a href="#Disability support">Disability support</a></p>
+                <p><a href="#Cancellation options">Cancellation options</a></p>
+                <p><a href="#Report neighbourhood concern">Report neighbourhood concern</a></p>
+              </div>
+              <div class="center">
+                <p class="bold">Hosting</p>
+                <p><a href="#Airbnb your home">Airbnb your home</a></p>
+                <p><a href="#Airbnb your experience">Airbnb your experience</a></p>
+                <p><a href="#Airbnb your service">Airbnb your service</a></p>
+                <p><a href="#AirCover for Hosts">AirCover for Hosts</a></p>
+                <p><a href="#Hosting resources">Hosting resources</a></p>
+                <p><a href="#Community forum">Community forum</a></p>
+                <p><a href="#Hosting responsibly">Hosting responsibly</a></p>
+                <p><a href="#Join a free hosting class"></a></p>
+                <p><a href="#Find a cohost">Find a co-host</a></p>
+                <p><a href="#Refer a host">Refer a host</a></p>
+              </div>
+              <div class="right">
+                <p class="bold">Airbnb</p>
+                <p><a href="#2025 Summer Release">2025 Summer Release</a></p>
+                <p><a href="#Newsroom">Newsroom</a></p>
+                <p><a href="#Careers">Careers</a></p>
+                <p><a href="#Investors">Investors</a></p>
+                <p><a href="#Airbnb.org emergency stays">Airbnb.org emergency stays</a></p>
+              </div>
+            </div>
+
+            <!-- footer last -->
+            <div class="footer_last">
+                <div id="left"><p>© 2026 Airbnb, Inc.·PrivacyTermsCompany details</p></div>
+            </div>
+            
+          </footer>
+
+          <!-- new page open -->
+           <div class="hide" id="hidee">
+         <div class="container">
+            <div id="Becomeahost" class="hidden">
+            <div id="child1"><h2>What would you like to host?</h2> <button id="closeBtn"><i class="fa-solid fa-xmark"></i></button></div> 
+            
+          <div class="child2">
+            <div class="schild"><img src="./aimg/home.png" alt=""></div>
+            <div class="schild"><img src="./aimg/experience (1).png" alt=""></div>
+            <div class="schild"><img src="./aimg/service.png" alt=""></div>
+          </div>
+           <div id="child3"><button type="submit">Next</button></div>
+           </div>
+         </div>
+         </div>
+     
+         <!-- filter option -->
+        <div class="hiddenpopup" id="filterPopup">
+        <h3>choose option</h3>
+        <div class="filterOption">
+            <input type="radio" id="rating" name="rb" value="rating">
+            <label for="rating">sort by rating</label>
+        </div>
+        <div class="filterOption">
+            <input type="radio" id="pricefortwo" name="rb" value="highLow">
+            <label for="pricefortwo">sort by High to low (price)</label>
+        </div>
+        <div class="filterOption">
+            <input type="radio" id="Home" name="rb" value="home">
+            <label for="Home">sort by home</label>
+        </div>
+        <div class="filterOption">
+             <input type="radio" id="Villa" name="rb" value="villa">
+            <label for="Villa">sort by villa</label>
+        </div>
+        <div class="filterOption">
+            <input type="radio" id="Apartment" name="rb" value="apartment">
+            <label for="Apartment">sort by apartment</label>
+        </div>
+        <div class="filterOption">
+             <input type="radio" id="Flat" name="rb" value="flat">
+            <label for="Flat">sort by flat</label>
+        </div>
+        <button id="applyFilter">Apply</button>
+        <button id="closeFilter">Cancel</button>
+    </div>
+
+         
+          </section>          
+         
+         <script src="airbnbj.js"></script>
+</body>
+</html>
